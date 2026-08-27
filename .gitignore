@@ -1,0 +1,19 @@
+# Firmware release assets are published through GitHub Releases, not Git.
+*.bin
+*.elf
+*.bit
+*.bit.z
+
+# Local build products, client binaries, logs, and RFID data.
+proxmark3
+proxmark3-modern
+*.log
+*.dump
+*.eml
+*.mfd
+*.json
+.proxmark3/
+build/
+release/
+tmp/
+
