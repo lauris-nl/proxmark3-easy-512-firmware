@@ -1,0 +1,8 @@
+# Proxmark3 Easy / compatible generic board with AT91SAM7S512.
+PLATFORM=PM3GENERIC
+PLATFORM_SIZE=512
+LED_ORDER=PM3EASY
+STANDALONE=
+
+# Keep this local build self-contained; installation is not required.
+INSTALLSUDO=sudo
